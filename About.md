@@ -1,0 +1,1 @@
+The Problem Solver project is a platform for solving classical tree-based problems, as AI-based problems.
